@@ -1,0 +1,190 @@
+/* Common */
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f2f4f7;
+    font-family:Georgia, serif;
+}
+
+/* Welcome Page */
+.menu{
+    width:650px;
+    background:white;
+    border:2px solid #4a6fdc;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+.menu h1{
+    text-align:center;
+    color:#2f9d58;
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+.menu a{
+    display:block;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:bold;
+    padding:20px;
+    margin:20px 0;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.menu a:nth-of-type(1){
+    color:#1b8f3a;
+    border:2px solid #7ddc98;
+    background:#eefaf2;
+}
+
+.menu a:nth-of-type(2){
+    color:#2563eb;
+    border:2px solid #8bb5ff;
+    background:#eef4ff;
+}
+
+.menu a:nth-of-type(3){
+    color:#f59e0b;
+    border:2px solid #f6c56d;
+    background:#fff8ed;
+}
+
+.menu a:nth-of-type(4){
+    color:#dc2626;
+    border:2px solid #ff9a9a;
+    background:#fff0f0;
+}
+
+.menu a:hover{
+    transform:translateX(10px);
+}
+
+/* Insert, Update, Delete Forms */
+form{
+    width:500px;
+    background:white;
+    border:2px solid #4a6fdc;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+
+
+input[type="text"]{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    box-sizing:border-box;
+    font-size:18px;
+}
+
+input[type="submit"],
+.button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#1b8f3a;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+input[type="submit"]:hover,
+.button:hover{
+    background:#146c2d;
+}
+
+/* Display Page */
+table{
+    width:80%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    border-radius:10px;
+    overflow:hidden;
+    margin:auto;
+}
+
+.Headings{
+    background:#4a6fdc;
+    color:white;
+    font-weight:bold;
+}
+
+td,th{
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f9f9f9;
+}
+
+tr:hover{
+    background:#eef4ff;
+}
+
+/* Display & Message Container */
+.container{
+    width:900px;
+    background:white;
+    border:2px solid #4a6fdc;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+/* Back Link */
+a{
+    text-decoration:none;
+    color:#2563eb;
+    font-size:22px;
+    font-weight:bold;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+.container{
+    width:500px;
+    background:white;
+    border:2px solid #4a6fdc;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.container h2{
+    color:#2f9d58;
+    margin-bottom:30px;
+}
+
+.back-btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:18px;
+}
+
+.back-btn:hover{
+    background:#1d4ed8;
+    text-decoration:none;
+}
